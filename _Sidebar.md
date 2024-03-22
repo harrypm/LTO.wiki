@@ -1,0 +1,24 @@
+# Home 
+
+# Hardware 
+
+- [Types of LTO Drives]
+- [Types of LTO Autoloaders]
+- [Interfaces]
+
+
+# Software 
+
+- [STFS]
+- [LTFS]
+
+# Guides 
+
+- [Deploying LTFS on Linux]
+- [Deploying LTFS on Windows]
+- [Deploying LTFS on MacOS]
+
+# Outher Tape Projects 
+
+- [Analog Tape Preservation](https://github.com/oyvindln/vhs-decode/wiki/)
+- [Digital Tape Preservation](https://github.com/oyvindln/vhs-decode/wiki/)
